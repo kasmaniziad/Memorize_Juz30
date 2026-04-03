@@ -39,4 +39,4 @@ If we update this policy, we will post the new version here with an updated date
 ## Contact
 
 If you have questions about this privacy policy, contact us at:
-**Email:** kasmaniziad@gmail.com
+**Email:** kasmaniziad@outlook.com
